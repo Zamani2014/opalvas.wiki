@@ -26,7 +26,7 @@ Arvidfava IT Engineering Company. (http://www.Arvidfava.ir)
 Visit My Official Website : [www.AliZamani.net](http://www.AliZamani.net)
 
 ### Screenshots
-Download Screenshots : Opal-Screenshot.rar
+Download Screenshots : [Screenshots](https://github.com/Zamani2014/opalvas/blob/master/Home_Opal-Screenshot.rar)
 
 Home Page :
 
